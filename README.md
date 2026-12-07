@@ -5,4 +5,4 @@
 <br>
 <br>
 <br>
-<a href="https://sourstuff.atabook.org/"> <img src="https://github.com/mapleham/hi/blob/3eb0d921aec2406deed022b9d6b23dfe1cf01437/Untitled2784_20261206173407.PNG" alt="sign my atabook!" width="200"/> <a href="https://pronouns.cc/@soursourstuff"> <img src="https://github.com/mapleham/hi/blob/b328e05f7e4d2b81924db09db611c5db93dfd411/Untitled2784_20261206173220.PNG" alt="info stuff" width="200"/>
+<a href="https://sourstuff.atabook.org/"> <img src="https://github.com/mapleham/hi/blob/3eb0d921aec2406deed022b9d6b23dfe1cf01437/Untitled2784_20261206173407.PNG" alt="sign my atabook!" width="200"/> <a href="https://pronouns.cc/@soursourstuff"> <img src="https://github.com/mapleham/hi/blob/b328e05f7e4d2b81924db09db611c5db93dfd411/Untitled2784_20261206173220.PNG" alt="info stuff" width="170"/>
